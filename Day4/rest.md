@@ -21,4 +21,4 @@ app.get("/reviewOfIphone")->app.get("/review")
    -*DELETE* -> Delete resource
 
 4. ** At code level -> prevent repetition -> Factory Design 
-5. ** At file level -> Strucuture to segregate the code -> MVC(Modern View Controller)
+5. ** At file level -> Strucuture to segregate the code -> MVC(Modern View Controller) architecture
